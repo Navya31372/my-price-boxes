@@ -5,35 +5,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Price Boxes</title>
   <style>
-    * { box-sizing: border-box; }
+  * { box-sizing: border-box; }
 
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 20px;
-      text-align: center;
-    }
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f7f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+  }
 
-    /* puts the boxes side by side with equal height */
-    .boxes {
-      display: flex;
-      gap: 20px;
-      max-width: 800px;
-      margin: auto;
-    }
+  h1 { color: #1f6f5b; }
 
-    .box {
-      flex: 1;
-      border: 2px solid #444;
-      border-radius: 8px;
-      padding: 20px;
-    }
+  /* puts the boxes side by side with equal height */
+  .boxes {
+    display: flex;
+    gap: 20px;
+    max-width: 800px;
+    margin: auto;
+  }
 
-    /* on phones, stack the boxes */
-    @media (max-width: 600px) {
-      .boxes { flex-direction: column; }
-    }
-  </style>
+  .box {
+    flex: 1;
+    background-color: white;
+    border-top: 6px solid #2a9d8f;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .box h2 { color: #2a9d8f; }
+
+  /* makes the price stand out */
+  .box h2 + p {
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+  /* highlights the middle plan */
+  .box:nth-child(2) { border-top-color: #e76f51; }
+  .box:nth-child(2) h2 { color: #e76f51; }
+
+  /* on phones, stack the boxes */
+  @media (max-width: 600px) {
+    .boxes { flex-direction: column; }
+  }
+</style> 
 </head>
 <body>
   <h1>Our Plans</h1>
