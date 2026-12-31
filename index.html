@@ -5,53 +5,70 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My Price Boxes</title>
   <style>
-  * { box-sizing: border-box; }
+    * { box-sizing: border-box; }
 
-  body {
-    font-family: Arial, sans-serif;
-    background-color: #f2f7f5;
-    color: #333;
-    margin: 0;
-    padding: 20px;
-    text-align: center;
-  }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f7f5;
+      background-image: url("background.png");
+      background-size: cover;
+      background-position: center;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+      min-height: 100vh;
+      text-align: center;
+    }
 
-  h1 { color: #1f6f5b; }
+    h1 {
+      display: inline-block;
+      background-color: white;
+      color: #1f6f5b;
+      padding: 8px 20px;
+      border-radius: 8px;
+    }
 
-  /* puts the boxes side by side with equal height */
-  .boxes {
-    display: flex;
-    gap: 20px;
-    max-width: 800px;
-    margin: auto;
-  }
+    /* puts the boxes side by side with equal height */
+    .boxes {
+      display: flex;
+      gap: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
 
-  .box {
-    flex: 1;
-    background-color: white;
-    border-top: 6px solid #2a9d8f;
-    border-radius: 10px;
-    padding: 20px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-  }
+    .box {
+      flex: 1;
+      background-color: white;
+      border-top: 6px solid #2a9d8f;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
 
-  .box h2 { color: #2a9d8f; }
+    .box h2 { color: #2a9d8f; }
 
-  /* makes the price stand out */
-  .box h2 + p {
-    font-size: 22px;
-    font-weight: bold;
-  }
+    /* makes the price stand out */
+    .box h2 + p {
+      font-size: 22px;
+      font-weight: bold;
+    }
 
-  /* highlights the middle plan */
-  .box:nth-child(2) { border-top-color: #e76f51; }
-  .box:nth-child(2) h2 { color: #e76f51; }
+    /* highlights the middle plan */
+    .box:nth-child(2) { border-top-color: #e76f51; }
+    .box:nth-child(2) h2 { color: #e76f51; }
 
-  /* on phones, stack the boxes */
-  @media (max-width: 600px) {
-    .boxes { flex-direction: column; }
-  }
-</style> 
+    .credit {
+      display: inline-block;
+      background-color: white;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* on phones, stack the boxes */
+    @media (max-width: 600px) {
+      .boxes { flex-direction: column; }
+    }
+  </style>
 </head>
 <body>
   <h1>Our Plans</h1>
@@ -75,5 +92,6 @@
       <p>Phone support</p>
     </div>
   </div>
+  <p><small class="credit">Background: <a href="https://commons.wikimedia.org/wiki/File:Green_Red_Gradient_Background.png">Green Red Gradient Background</a> by Cebarrameda, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></p>
 </body>
 </html>
