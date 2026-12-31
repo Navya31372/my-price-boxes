@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Price Boxes</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* puts the boxes side by side with equal height */
+    .boxes {
+      display: flex;
+      gap: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .box {
+      flex: 1;
+      border: 2px solid #444;
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    /* on phones, stack the boxes */
+    @media (max-width: 600px) {
+      .boxes { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Our Plans</h1>
+  <div class="boxes">
+    <div class="box">
+      <h2>Basic</h2>
+      <p>₹99 / month</p>
+      <p>1 user</p>
+    </div>
+    <div class="box">
+      <h2>Standard</h2>
+      <p>₹199 / month</p>
+      <p>3 users</p>
+      <p>Email support</p>
+    </div>
+    <div class="box">
+      <h2>Premium</h2>
+      <p>₹299 / month</p>
+      <p>5 users</p>
+      <p>Email support</p>
+      <p>Phone support</p>
+    </div>
+  </div>
+</body>
+</html>
